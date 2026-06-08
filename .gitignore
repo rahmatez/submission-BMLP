@@ -1,0 +1,11 @@
+# Virtual environment
+.venv/
+
+# Matplotlib cache/config
+.matplotlib/
+
+# Notebook submission (jangan di-push ke GitHub)
+# Bracket [] harus di-escape agar nama file cocok
+\[Clustering\]_Submission_Akhir_BMLP_Rahmat\ Ashari.ipynb
+\[Clustering\]_Submission_Akhir_BMLP_Your_Name.ipynb
+\[Klasifikasi\]_Submission_Akhir_BMLP_Rahmat\ Ashari.ipynb
